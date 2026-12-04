@@ -99,7 +99,7 @@ export async function createBuildWebHook(
     await repoApi.repoCreateHook({ owner: teamName, repo: repoName, body: createHookOption })
     console.info(`Gitea webhook created for repository: ${repoName} in ${teamName}`)
   } catch (error) {
-    throw new Error(`Error creating Gitea webhook`)
+    throw new Error(`Error creating Gitea webhook`, { cause: error })
   }
 }
 // Logic to update a webhook for repos in an organization
@@ -134,7 +134,7 @@ export async function updateBuildWebHook(
     )
     console.info(`Gitea webhook updated for repository: ${repoName} in ${teamName}`)
   } catch (error) {
-    throw new Error('Error updating Gitea webhook')
+    throw new Error('Error updating Gitea webhook', { cause: error })
   }
 }
 
@@ -158,6 +158,6 @@ export async function deleteBuildWebHook(
     )
     console.info(`Gitea webhook deleted for repository: ${repoName} in ${teamName}`)
   } catch (error) {
-    throw new Error('Error deleting Gitea webhook')
+    throw new Error('Error deleting Gitea webhook', { cause: error })
   }
 }

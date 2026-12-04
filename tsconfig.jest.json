@@ -9,11 +9,9 @@
     ],
     "target": "es2020",
     "module": "commonjs",
-    "moduleResolution": "node",
     "allowSyntheticDefaultImports": true,
     "esModuleInterop": true
   },
   "exclude": ["node_modules", "dist"],
-  "include": ["src", "jest.config.ts"],
-  "types": ["jest"]
+  "include": ["src", "jest.config.ts"]
 }

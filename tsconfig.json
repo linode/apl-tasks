@@ -11,7 +11,9 @@
       "dom"
     ],
     "module": "commonjs",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
+    "rootDir": ".",
+    "types": ["node", "jest"],
     "outDir": "dist",
     "resolveJsonModule": true,
     "skipLibCheck": true,
