@@ -59,6 +59,12 @@ describe('manageHarborOidcConfig', () => {
     )
   })
 
+  it('configures Harbor with the client ID supplied in the configuration', async () => {
+    await manageHarborOidcConfig(configureApi, harborConfig({ oidcClientId: 'harbor' }))
+
+    expect(mockConfigureApi.updateConfigurations).toHaveBeenCalledWith(expectConfigurations({ oidcClientId: 'harbor' }))
+  })
+
   it('configures Harbor with the identity provider name supplied in the configuration', async () => {
     await manageHarborOidcConfig(configureApi, harborConfig({ oidcName: 'dex' }))
 
