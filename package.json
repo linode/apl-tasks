@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@kubernetes/client-node": "2.0.2",
-    "@linode/apl-k8s-operator": "0.3.0",
+    "@linode/apl-k8s-operator": "0.3.2",
     "@linode/gitea-client-fetch": "^1.25.2",
     "@linode/harbor-client-fetch": "^2.15.0",
     "@linode/keycloak-client-fetch": "^26.4.7",
