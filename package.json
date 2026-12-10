@@ -9,17 +9,17 @@
     }
   },
   "dependencies": {
-    "@kubernetes/client-node": "1.4.0",
-    "@linode/apl-k8s-operator": "0.1.0",
+    "@kubernetes/client-node": "2.0.2",
+    "@linode/apl-k8s-operator": "0.3.0",
     "@linode/gitea-client-fetch": "^1.25.2",
     "@linode/harbor-client-fetch": "^2.15.0",
     "@linode/keycloak-client-fetch": "^26.4.7",
     "async-retry": "^1.3.3",
-    "dotenv": "^18.0.6",
-    "envalid": "8.2.0",
+    "dotenv": "^18.0.10",
+    "envalid": "9.0.0",
     "generate-password": "^1.7.1",
     "lodash": "4.18.1",
-    "openid-client": "6.8.8"
+    "openid-client": "6.9.1"
   },
   "description": "Tasks needed by the APL Container Platform to glue all the pieces together.",
   "devEngines": {
@@ -35,33 +35,33 @@
     }
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.3",
-    "@commitlint/config-conventional": "21.2.3",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@eslint/compat": "^2.1.1",
     "@eslint/eslintrc": "^3.3.7",
-    "@eslint/js": "^9.39.1",
+    "@eslint/js": "10.0.1",
     "@types/async-retry": "1.4.9",
-    "@types/jest": "^30.0.0",
-    "@types/lodash": "4.17.25",
-    "@types/node": "24.10.0",
-    "@typescript-eslint/eslint-plugin": "^8.71.1",
-    "@typescript-eslint/parser": "^8.29.0",
-    "commitizen": "4.3.2",
-    "cz-conventional-changelog": "3.3.0",
-    "eslint": "^10.12.0",
-    "eslint-config-prettier": "^10.0.5",
-    "eslint-plugin-import": "^2.32.0",
-    "eslint-plugin-prettier": "^5.5.6",
-    "globals": "^17.13.0",
+    "@types/jest": "30.0.0",
+    "@types/lodash": "4.17.28",
+    "@types/node": "26.6.11",
+    "@typescript-eslint/eslint-plugin": "8.74.0",
+    "@typescript-eslint/parser": "8.74.0",
+    "commitizen": "5.0.1",
+    "cz-conventional-changelog": "4.0.0",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.1.9",
+    "eslint-plugin-import": "2.32.0",
+    "eslint-plugin-prettier": "5.5.7",
+    "globals": "17.15.0",
     "husky": "9.1.7",
-    "jest": "^30.5.2",
-    "lint-staged": "16.2.7",
+    "jest": "30.5.2",
+    "lint-staged": "17.6.3",
     "npm-run-all": "4.1.5",
-    "prettier": "^3.9.9",
-    "ts-jest": "^29.4.14",
-    "ts-node": "^10.9.2",
-    "tsx": "^4.23.15",
-    "typescript": "^5.9.3"
+    "prettier": "3.10.2",
+    "ts-jest": "29.4.15",
+    "ts-node": "10.9.2",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3"
   },
   "engines": {
     "node": ">=24.22.1 <25",
@@ -110,5 +110,10 @@
     "operator:keycloak": "node dist/src/operators/keycloak/keycloak.js",
     "test": "NODE_ENV=test jest"
   },
-  "version": "4.0.0"
+  "version": "4.0.0",
+  "overrides": {
+    "eslint-plugin-import": {
+      "eslint": "$eslint"
+    }
+  }
 }

@@ -119,7 +119,7 @@ export async function createK8sSecret({
   try {
     await client.createNamespacedSecret({ namespace, body: secret })
   } catch (e) {
-    throw new Error(`Secret '${name}' already exists in namespace '${namespace}'`)
+    throw new Error(`Secret '${name}' already exists in namespace '${namespace}'`, { cause: e })
   }
   // get service account we want to add the secret to as pull secret
   const saRes = await client.readNamespacedServiceAccount({
@@ -187,7 +187,7 @@ export async function createBuildsK8sSecret({
   try {
     await client.createNamespacedSecret({ namespace, body: secret })
   } catch (e) {
-    throw new Error(`Secret '${name}' already exists in namespace '${namespace}'`)
+    throw new Error(`Secret '${name}' already exists in namespace '${namespace}'`, { cause: e })
   }
 }
 
@@ -215,6 +215,6 @@ export async function deleteSecret(namespace: string, name: string): Promise<voi
   try {
     await client.deleteNamespacedSecret({ name, namespace })
   } catch (e) {
-    throw new Error(`Secret '${name}' does not exist in namespace '${namespace}'`)
+    throw new Error(`Secret '${name}' does not exist in namespace '${namespace}'`, { cause: e })
   }
 }
