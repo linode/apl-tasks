@@ -10,7 +10,7 @@ export default async function manageHarborOidcConfig(
   const config: Configurations = {
     authMode: 'oidc_auth',
     oidcAdminGroup: 'platform-admin',
-    oidcClientId: 'otomi',
+    oidcClientId: harborConfig.oidcClientId,
     oidcClientSecret: harborConfig.oidcClientSecret,
     oidcEndpoint: harborConfig.oidcEndpoint,
     oidcGroupsClaim: 'groups',
