@@ -88,7 +88,7 @@ describe('harborOperator', () => {
     oidcUserClaim: 'email',
     oidcAutoOnboard: true,
     oidcGroupsClaim: 'groups',
-    oidcName: 'keycloak',
+    oidcName: 'dex',
     oidcScope: 'openid',
     teamNamespaces: [],
   }
