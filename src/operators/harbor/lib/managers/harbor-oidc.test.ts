@@ -25,7 +25,7 @@ describe('manageHarborOidcConfig', () => {
       oidcUserClaim: 'email',
       oidcAutoOnboard: true,
       oidcGroupsClaim: 'groups',
-      oidcName: 'keycloak',
+      oidcName: 'dex',
       oidcScope: 'openid email profile groups',
       teamNamespaces: [],
       ...overrides,
